@@ -1,9 +1,14 @@
 # Ex.No.12---CISCO-Certificate
 
-certificate-1
-<img width="1025" height="793" alt="image" src="https://github.com/user-attachments/assets/911a6d4f-8770-4033-9020-34a479e2c6fa" />
+**CERTIFICATE-I**
 
-certificate-2
-<img width="1222" height="827" alt="image" src="https://github.com/user-attachments/assets/95585e56-f4a7-4bb9-b9dd-86ef7b05c3d8" />
+
+<img width="1027" height="792" alt="image" src="https://github.com/user-attachments/assets/941fca66-c7c1-439c-b340-23f256e61237" />
+
+
+----------------------
+**CERTIFICATE-II**
+
+<img width="1157" height="782" alt="image" src="https://github.com/user-attachments/assets/bffe5e64-457d-4fdf-8e7c-30b16e59910a" />
 
 
